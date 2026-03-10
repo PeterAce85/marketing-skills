@@ -1,0 +1,22 @@
+{
+  "name": "mktg-skills",
+  "version": "1.0.0",
+  "description": "Marketing-focused Claude Code skills for Aceable — content creation, campaigns, social media, and brand voice",
+  "author": {
+    "name": "Aceable Marketing",
+    "url": "https://www.aceable.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "content",
+    "seo",
+    "campaigns",
+    "ads",
+    "social-media",
+    "brand-voice",
+    "aceable"
+  ],
+  "repository": "https://github.com/aceable-ai/mktg-skills",
+  "homepage": "https://aceable-ai.github.io/mktg-skills/"
+}

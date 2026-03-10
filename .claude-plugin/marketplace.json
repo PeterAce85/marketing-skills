@@ -1,0 +1,35 @@
+{
+  "name": "mktg-skills",
+  "description": "Marketing skills for Aceable — content, campaigns, social, and brand voice",
+  "owner": {
+    "name": "Aceable Marketing",
+    "url": "https://www.aceable.com"
+  },
+  "plugins": [
+    {
+      "name": "mktg-skills",
+      "source": "./",
+      "description": "Complete bundle: 8 marketing skills for content creation, campaign planning, social media, and brand voice consistency. Built for Aceable's marketing team.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Aceable Marketing",
+        "url": "https://www.aceable.com"
+      },
+      "category": "marketing",
+      "keywords": [
+        "marketing",
+        "content",
+        "seo",
+        "campaigns",
+        "ads",
+        "social-media",
+        "brand-voice",
+        "aceable",
+        "skills"
+      ],
+      "homepage": "https://aceable-ai.github.io/mktg-skills/",
+      "repository": "https://github.com/aceable-ai/mktg-skills",
+      "license": "MIT"
+    }
+  ]
+}
