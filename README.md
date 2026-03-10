@@ -25,7 +25,7 @@ Run this in your project root:
 npx github:aceable-ai/mktg-skills
 ```
 
-This copies all 8 skills into `.claude/skills/` in your project.
+This installs 7 slash commands (with brand voice baked in) to `.claude/commands/` in your project.
 
 ## Usage
 

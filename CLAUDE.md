@@ -65,7 +65,7 @@ Users install skills into their project via:
 ```
 npx github:aceable-ai/mktg-skills
 ```
-This copies all skill files into `.claude/skills/` in the current project.
+This copies all skill files into `.claude/commands/` in the current project.
 
 ### When Adding New Skills
 1. Create skill directory under `skills/`
