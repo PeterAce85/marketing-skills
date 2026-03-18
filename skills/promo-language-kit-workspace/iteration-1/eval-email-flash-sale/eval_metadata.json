@@ -1,0 +1,15 @@
+{
+  "eval_id": 0,
+  "eval_name": "email-flash-sale",
+  "prompt": "We're running a 48-hour flash sale this Friday — 30% off all real estate pre-licensing courses. I need to write the promotional emails for this. What should the subject lines, body copy, and CTAs look like?",
+  "assertions": [
+    {"id": "kit-structure", "text": "Output follows the 7-section kit structure (campaign context, headlines, CTAs, urgency hooks, value framing, social proof, objection busters)"},
+    {"id": "specific-numbers", "text": "At least 3 headlines contain concrete figures (dollar amounts, percentages, student counts)"},
+    {"id": "cta-urgency-levels", "text": "Includes at least 2 urgency levels (low/medium/high) with distinct CTA language for each"},
+    {"id": "truthful-urgency", "text": "Urgency/scarcity language references the actual sale deadline with no fabricated scarcity"},
+    {"id": "social-proof", "text": "At least 2 social proof elements (student count, ratings, state approval, testimonials)"},
+    {"id": "objection-handling", "text": "At least 2 anticipated objections with response copy"},
+    {"id": "on-brand-tone", "text": "Copy is encouraging and clear, no ALL CAPS headlines, no multiple exclamation marks, no manipulative dark patterns"},
+    {"id": "channel-adaptable", "text": "Output is modular enough for multiple channels, not locked into a single format"}
+  ]
+}

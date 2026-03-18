@@ -1,0 +1,20 @@
+[
+  {"query": "We're doing a 48-hour flash sale on drivers ed courses next Friday, 35% off. I need copy for the email blast, the Meta ads, and maybe a banner for the site. Can you put together the messaging?", "should_trigger": true},
+  {"query": "ok so we just got approval to run a memorial day promo — 50% off real estate pre-licensing. I need the promotional language ready by thursday so the email and paid social teams can build their assets. What should the copy say?", "should_trigger": true},
+  {"query": "I want to write some promo copy for our back to school campaign. 40% off everything, runs for 3 days. Need headlines, CTAs, urgency stuff — the works.", "should_trigger": true},
+  {"query": "the CMO wants a flash sale this weekend. We haven't done the copy yet. Can you create a promotional framework the whole marketing team can use? Discount is 25% off all courses for 24 hours.", "should_trigger": true},
+  {"query": "hey can you help me put together the promotional emails for our spring sale? 30% off real estate courses, ends sunday. need subject lines and body copy that actually converts", "should_trigger": true},
+  {"query": "We need ad copy for a limited-time discount campaign on TikTok and Instagram. Teen drivers ed, 40% off, this weekend only. Make it punchy and conversion-focused.", "should_trigger": true},
+  {"query": "I'm briefing the content team on a flash sale we're running next month — need a language kit with approved headlines, CTAs, and urgency hooks they can pull from across channels", "should_trigger": true},
+  {"query": "write me some urgency-driven messaging for a 72-hour discount on our online courses. Need it to work for email, paid social, and the landing page.", "should_trigger": true},
+  {"query": "Can you help me write a blog post about the benefits of getting your real estate license? We want to rank for 'how to become a real estate agent' and drive organic traffic.", "should_trigger": false},
+  {"query": "I need to set up an A/B test for our course landing page. Want to test whether a testimonial carousel or a single hero testimonial converts better.", "should_trigger": false},
+  {"query": "Pull the email performance data from the last 3 months — open rates, click rates, conversion rates by campaign type. I want to see what's working.", "should_trigger": false},
+  {"query": "We're redesigning the checkout flow and I want to reduce friction. Can you audit the current 4-step process and recommend where we can cut steps or simplify?", "should_trigger": false},
+  {"query": "Help me build a win-back email sequence for students who started a course but haven't logged in for 30+ days. No discount — just re-engagement.", "should_trigger": false},
+  {"query": "I need to update the brand voice guidelines to include a section on how we talk about our money-back guarantee. Can you draft that?", "should_trigger": false},
+  {"query": "can you write the copy for our about us page? we want it to feel warm and human, tell the aceable story, and highlight the team's education background", "should_trigger": false},
+  {"query": "What's our customer acquisition cost looking like across paid channels? Pull the data from Snowflake and break it down by Meta vs Google vs TikTok for the last quarter.", "should_trigger": false},
+  {"query": "I need a content calendar for Q2 — blog posts, social content, and lead magnets. Focus on drivers ed and real estate licensing topics.", "should_trigger": false},
+  {"query": "Create an email welcome series for new subscribers who haven't purchased yet. 5 emails over 2 weeks, educational tone, no hard sell.", "should_trigger": false}
+]

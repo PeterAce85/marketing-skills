@@ -1,0 +1,26 @@
+{
+  "skill_name": "promo-language-kit",
+  "evals": [
+    {
+      "id": 0,
+      "name": "email-flash-sale",
+      "prompt": "We're running a 48-hour flash sale this Friday — 30% off all real estate pre-licensing courses. I need to write the promotional emails for this. What should the subject lines, body copy, and CTAs look like?",
+      "expected_output": "Promotional language kit with headlines/subject lines, CTAs across urgency levels, urgency hooks, value framing, social proof, and objection busters tailored to real estate pre-licensing",
+      "files": []
+    },
+    {
+      "id": 1,
+      "name": "paid-social-memorial-day",
+      "prompt": "Create ad copy for a Memorial Day weekend flash sale — 50% off teen drivers ed. Running on Meta and TikTok. Need headlines, primary text, and CTAs for both platforms.",
+      "expected_output": "Promotional language kit with platform-adapted headlines, CTAs, urgency hooks, and value framing for Meta and TikTok, specific to teen drivers ed",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "cross-channel-brief",
+      "prompt": "We're launching a 72-hour back-to-school flash sale next week — 40% off all courses. I need a promotional copy framework the email, paid social, and content teams can all work from. What's the play?",
+      "expected_output": "Complete promotional language kit with all 7 sections, channel adaptation notes, structured so multiple teams can pull from the same source",
+      "files": []
+    }
+  ]
+}

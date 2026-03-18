@@ -1,0 +1,53 @@
+{
+  "eval_id": 2,
+  "eval_name": "cross-channel-brief",
+  "configuration": "with_skill",
+  "expectations": [
+    {
+      "text": "Output follows the 7-section kit structure",
+      "passed": true,
+      "evidence": "All 7 sections present: Campaign Context, 7 Headlines with annotations, 7 CTAs across urgency levels, 7 Urgency and Scarcity Hooks, 7 Value Framing Lines, 5 Social Proof Lines, 5 Objection Busters."
+    },
+    {
+      "text": "At least 3 headlines contain concrete figures",
+      "passed": true,
+      "evidence": "Multiple headlines with concrete figures: '40% Off', '$100+', '72 Hours', specific dollar comparisons in value framing."
+    },
+    {
+      "text": "CTAs span at least 2 urgency levels",
+      "passed": true,
+      "evidence": "Three explicit tiers labeled: Low ('Explore courses at 40% off'), Medium ('Claim my 40% discount'), High ('Enroll before it's over'). Plus microcopy pairings."
+    },
+    {
+      "text": "Urgency is truthful with real deadlines",
+      "passed": true,
+      "evidence": "References real 72-hour window. Explicit note: 'Never fabricate enrollment counts or false scarcity. If we have real-time data, use it. If not, lean on outcome-based urgency.'"
+    },
+    {
+      "text": "At least 2 social proof elements",
+      "passed": true,
+      "evidence": "5 social proof lines: '500,000 students', '4.8-star across 50,000+ reviews', 'State-approved', plus team notes to swap in fresh testimonials."
+    },
+    {
+      "text": "At least 2 objections with response copy",
+      "passed": true,
+      "evidence": "5 objections in table format: online legitimacy, pass rates, time, price, course selection uncertainty."
+    },
+    {
+      "text": "On-brand tone",
+      "passed": true,
+      "evidence": "Explicit Tone Guardrails section with Do/Don't list. Sentence case, no caps abuse, brand-appropriate language throughout."
+    },
+    {
+      "text": "Channel-adaptable output",
+      "passed": true,
+      "evidence": "Detailed Channel Adaptation Guide for email (3-send cadence), paid social (Meta/TikTok/Google), content/SEO, SMS/push. Plus Quick Reference Table mapping top picks per channel."
+    }
+  ],
+  "summary": {
+    "passed": 8,
+    "failed": 0,
+    "total": 8,
+    "pass_rate": 1.0
+  }
+}

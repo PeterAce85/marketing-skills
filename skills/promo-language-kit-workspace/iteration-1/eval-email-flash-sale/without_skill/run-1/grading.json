@@ -1,0 +1,53 @@
+{
+  "eval_id": 0,
+  "eval_name": "email-flash-sale",
+  "configuration": "without_skill",
+  "expectations": [
+    {
+      "text": "Output follows the 7-section kit structure",
+      "passed": false,
+      "evidence": "No kit structure. Output goes directly to a 3-email campaign sequence with subject lines, body copy, and CTAs per email. No separate headlines bank, urgency hooks section, or value framing section."
+    },
+    {
+      "text": "At least 3 headlines contain concrete figures",
+      "passed": true,
+      "evidence": "Subject lines contain '30% off' consistently across all 15 variants. Also references '$500+' comparison and specific hours remaining."
+    },
+    {
+      "text": "CTAs span at least 2 urgency levels",
+      "passed": false,
+      "evidence": "Each email has a single CTA that escalates across the sequence (Get 30% off now \u2192 Save 30% today \u2192 Claim your 30% off), but no reusable CTA bank organized by urgency level."
+    },
+    {
+      "text": "Urgency is truthful with real deadlines",
+      "passed": true,
+      "evidence": "References real 48-hour window: '48 hours only', 'ends tonight', 'hours left'. No fabricated scarcity."
+    },
+    {
+      "text": "At least 2 social proof elements",
+      "passed": true,
+      "evidence": "Includes '50+ years of combined experience', 'state-approved courses', 'Thousands of students have already passed'. Multiple proof points woven into body copy."
+    },
+    {
+      "text": "At least 2 objections with response copy",
+      "passed": false,
+      "evidence": "No objection handling section. Some objections are indirectly addressed in body copy (state-approved, learn anywhere) but no explicit objection-response framework."
+    },
+    {
+      "text": "On-brand tone",
+      "passed": true,
+      "evidence": "Sentence case, warm tone, encouraging sign-offs ('You've got this \u2014 and we've got you', 'Keep moving forward'), proper use of brand colors noted."
+    },
+    {
+      "text": "Channel-adaptable output",
+      "passed": false,
+      "evidence": "Output is email-only. Includes email design notes, segmentation, and compliance but no adaptation guidance for other channels."
+    }
+  ],
+  "summary": {
+    "passed": 4,
+    "failed": 4,
+    "total": 8,
+    "pass_rate": 0.5
+  }
+}

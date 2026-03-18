@@ -1,0 +1,15 @@
+{
+  "eval_id": 0,
+  "eval_name": "email-flash-sale",
+  "configuration": "with_skill",
+  "expectations": [
+    {"text": "Output follows the 7-section kit structure", "passed": true, "evidence": "All 7 sections present: Campaign Context (line 5), Headlines (line 14), CTAs (line 26), Urgency & Scarcity Hooks (line 47), Value Framing Lines (line 64), Social Proof Lines (line 81), Objection Busters (line 91)"},
+    {"text": "At least 3 headlines contain concrete figures", "passed": true, "evidence": "7/7 headlines contain specific numbers: '30% Off' appears in 6 headlines, plus references to 'Thousands' of agents"},
+    {"text": "CTAs span at least 2 urgency levels", "passed": true, "evidence": "Three explicit urgency tiers: Low ('Explore real estate courses'), Medium ('Claim my 30% discount'), High ('Enroll before midnight')"},
+    {"text": "Urgency is truthful with real deadlines", "passed": true, "evidence": "All urgency references real 48-hour window: 'ends Saturday at midnight', '48 hours. That's it.' No fabricated scarcity numbers."},
+    {"text": "At least 2 social proof elements", "passed": true, "evidence": "5 social proof lines including: 'hundreds of thousands of students', '4.8-star average rating', 'State-approved', '50+ years of combined experience'"},
+    {"text": "At least 2 objections with response copy", "passed": true, "evidence": "5 objections addressed in table format: online legitimacy, pass anxiety, time concerns, price skepticism, career uncertainty"},
+    {"text": "On-brand tone", "passed": true, "evidence": "Sentence case throughout, no ALL CAPS, no exclamation mark abuse, encouraging tone ('You've got this'), includes explicit Tone Guardrails section"},
+    {"text": "Channel-adaptable output", "passed": true, "evidence": "Kit is modular + includes Channel Adaptation Notes section for paid social, SMS/push, landing pages, and blog/content"}
+  ]
+}

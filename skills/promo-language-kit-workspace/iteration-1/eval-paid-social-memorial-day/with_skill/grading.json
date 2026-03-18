@@ -1,0 +1,15 @@
+{
+  "eval_id": 1,
+  "eval_name": "paid-social-memorial-day",
+  "configuration": "with_skill",
+  "expectations": [
+    {"text": "Output follows the 7-section kit structure", "passed": true, "evidence": "All 7 sections present and clearly labeled: Campaign Context, Headlines (7), CTAs (7), Urgency & Scarcity Hooks (7), Value Framing Lines (6), Social Proof Lines (4), Objection Busters (4)"},
+    {"text": "At least 3 headlines contain concrete figures", "passed": true, "evidence": "6/7 headlines contain specific numbers: '50% Off', 'Half Off', 'Save 50%', '500K+ Students'. Concrete figures throughout."},
+    {"text": "CTAs span at least 2 urgency levels", "passed": true, "evidence": "Three explicit tiers: Low ('Start my course'), Medium ('Claim my 50% off'), High ('Enroll before midnight'). Plus microcopy pairings."},
+    {"text": "Urgency is truthful with real deadlines", "passed": true, "evidence": "References Memorial Day weekend: 'ends Monday at midnight', 'Memorial Day weekend only'. Explicit note: never fabricate enrollment counts."},
+    {"text": "At least 2 social proof elements", "passed": true, "evidence": "4 social proof lines: '500,000+ students', '4.8-star across 50,000+ reviews', 'State-approved in all 50 states', '#1 online drivers ed'"},
+    {"text": "At least 2 objections with response copy", "passed": true, "evidence": "4 objections in table: online legitimacy, pass rates, time, price skepticism. Each with concise response copy."},
+    {"text": "On-brand tone", "passed": true, "evidence": "Sentence case headlines, no exclamation abuse, encouraging tone, teen variants use casual voice appropriately. Explicit compliance notes section."},
+    {"text": "Channel-adaptable output", "passed": true, "evidence": "Kit structure is channel-agnostic, plus dedicated Meta (5 variants) and TikTok (5 variants) sections with platform-specific formatting."}
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "eval_id": 2,
+  "eval_name": "cross-channel-brief",
+  "configuration": "without_skill",
+  "expectations": [
+    {
+      "text": "Output follows the 7-section kit structure",
+      "passed": false,
+      "evidence": "Has a 'Shared Language Kit' section with headline bank, CTAs, urgency language, and proof points \u2014 but missing Value Framing, Social Proof (as dedicated section), and Objection Busters sections. Structure is ad-hoc rather than the standardized 7-section format."
+    },
+    {
+      "text": "At least 3 headlines contain concrete figures",
+      "passed": true,
+      "evidence": "Headline bank contains '40%' in 7/8 headlines. Specific figures throughout channel briefs."
+    },
+    {
+      "text": "CTAs span at least 2 urgency levels",
+      "passed": false,
+      "evidence": "5 CTAs listed with some variation ('Get 40% off now', 'Start for less', 'Save 40% before time runs out') but not explicitly organized by urgency level. No low/medium/high framework."
+    },
+    {
+      "text": "Urgency is truthful with real deadlines",
+      "passed": true,
+      "evidence": "References '72 hours only', 'Ends [Day] at midnight'. Explicit warning: 'Do NOT use: Almost gone! / Selling out fast! / Last chance EVER!'"
+    },
+    {
+      "text": "At least 2 social proof elements",
+      "passed": true,
+      "evidence": "Proof points section includes: 'State-approved courses', '50+ years of combined educator experience', 'Thousands of students already licensed'."
+    },
+    {
+      "text": "At least 2 objections with response copy",
+      "passed": false,
+      "evidence": "Landing page FAQ section addresses 4 questions but they're basic info (promo code, duration, course coverage) not buyer objections. No dedicated objection-busting framework."
+    },
+    {
+      "text": "On-brand tone",
+      "passed": true,
+      "evidence": "Explicit Brand Guardrails section with 8 rules. Sentence case, honest urgency, human tone. 'If it sounds like spam, rewrite it.'"
+    },
+    {
+      "text": "Channel-adaptable output",
+      "passed": true,
+      "evidence": "Comprehensive multi-channel output: 3 email sends, Meta/TikTok/Google ads, blog/SEO/organic social, plus audience matrix and UTM tagging."
+    }
+  ],
+  "summary": {
+    "passed": 5,
+    "failed": 3,
+    "total": 8,
+    "pass_rate": 0.625
+  }
+}

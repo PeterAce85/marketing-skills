@@ -1,0 +1,53 @@
+{
+  "eval_id": 1,
+  "eval_name": "paid-social-memorial-day",
+  "configuration": "without_skill",
+  "expectations": [
+    {
+      "text": "Output follows the 7-section kit structure",
+      "passed": false,
+      "evidence": "No kit structure. Output jumps directly to platform-specific ad copy: 4 Meta ad sets + 4 TikTok ads. No reusable language components."
+    },
+    {
+      "text": "At least 3 headlines contain concrete figures",
+      "passed": true,
+      "evidence": "Headlines contain '50% off', 'Half off', 'a million students' across multiple ad variants."
+    },
+    {
+      "text": "CTAs span at least 2 urgency levels",
+      "passed": false,
+      "evidence": "CTAs vary per ad ('Get 50% Off', 'Start Saving Now', 'Claim Your Deal', 'Get Started') but are not organized by urgency level. No reusable CTA framework."
+    },
+    {
+      "text": "Urgency is truthful with real deadlines",
+      "passed": true,
+      "evidence": "References 'this weekend only', 'sale ends Monday', 'Memorial Day weekend'. No fabricated scarcity."
+    },
+    {
+      "text": "At least 2 social proof elements",
+      "passed": true,
+      "evidence": "'Over a million students', '50+ years of combined experience', 'state-approved' woven into ad copy."
+    },
+    {
+      "text": "At least 2 objections with response copy",
+      "passed": false,
+      "evidence": "No objection handling section. Some objections addressed implicitly in ad copy (state-approved, pass the first time) but no explicit framework."
+    },
+    {
+      "text": "On-brand tone",
+      "passed": true,
+      "evidence": "Sentence case, appropriate tone split between parent and teen audiences, no fear-based messaging, no manipulative urgency."
+    },
+    {
+      "text": "Channel-adaptable output",
+      "passed": false,
+      "evidence": "Output is paid-social-only (Meta + TikTok). Platform strategy notes included but no broader channel adaptation for email, landing pages, etc."
+    }
+  ],
+  "summary": {
+    "passed": 4,
+    "failed": 4,
+    "total": 8,
+    "pass_rate": 0.5
+  }
+}

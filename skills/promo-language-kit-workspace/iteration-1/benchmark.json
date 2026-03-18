@@ -1,0 +1,413 @@
+{
+  "metadata": {
+    "skill_name": "promo-language-kit",
+    "skill_path": "<path/to/skill>",
+    "executor_model": "<model-name>",
+    "analyzer_model": "<model-name>",
+    "timestamp": "2026-03-18T15:59:20Z",
+    "evals_run": [
+      0,
+      1,
+      2
+    ],
+    "runs_per_configuration": 3
+  },
+  "runs": [
+    {
+      "eval_id": 2,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 8,
+        "failed": 0,
+        "total": 8,
+        "time_seconds": 99.6,
+        "tokens": 19400,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Output follows the 7-section kit structure",
+          "passed": true,
+          "evidence": "All 7 sections present: Campaign Context, 7 Headlines with annotations, 7 CTAs across urgency levels, 7 Urgency and Scarcity Hooks, 7 Value Framing Lines, 5 Social Proof Lines, 5 Objection Busters."
+        },
+        {
+          "text": "At least 3 headlines contain concrete figures",
+          "passed": true,
+          "evidence": "Multiple headlines with concrete figures: '40% Off', '$100+', '72 Hours', specific dollar comparisons in value framing."
+        },
+        {
+          "text": "CTAs span at least 2 urgency levels",
+          "passed": true,
+          "evidence": "Three explicit tiers labeled: Low ('Explore courses at 40% off'), Medium ('Claim my 40% discount'), High ('Enroll before it's over'). Plus microcopy pairings."
+        },
+        {
+          "text": "Urgency is truthful with real deadlines",
+          "passed": true,
+          "evidence": "References real 72-hour window. Explicit note: 'Never fabricate enrollment counts or false scarcity. If we have real-time data, use it. If not, lean on outcome-based urgency.'"
+        },
+        {
+          "text": "At least 2 social proof elements",
+          "passed": true,
+          "evidence": "5 social proof lines: '500,000 students', '4.8-star across 50,000+ reviews', 'State-approved', plus team notes to swap in fresh testimonials."
+        },
+        {
+          "text": "At least 2 objections with response copy",
+          "passed": true,
+          "evidence": "5 objections in table format: online legitimacy, pass rates, time, price, course selection uncertainty."
+        },
+        {
+          "text": "On-brand tone",
+          "passed": true,
+          "evidence": "Explicit Tone Guardrails section with Do/Don't list. Sentence case, no caps abuse, brand-appropriate language throughout."
+        },
+        {
+          "text": "Channel-adaptable output",
+          "passed": true,
+          "evidence": "Detailed Channel Adaptation Guide for email (3-send cadence), paid social (Meta/TikTok/Google), content/SEO, SMS/push. Plus Quick Reference Table mapping top picks per channel."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 0,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 8,
+        "failed": 0,
+        "total": 8,
+        "time_seconds": 80.2,
+        "tokens": 18749,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Output follows the 7-section kit structure",
+          "passed": true,
+          "evidence": "All 7 sections present: Campaign Context (line 5), Headlines (line 14), CTAs (line 26), Urgency & Scarcity Hooks (line 47), Value Framing Lines (line 64), Social Proof Lines (line 81), Objection Busters (line 91)"
+        },
+        {
+          "text": "At least 3 headlines contain concrete figures",
+          "passed": true,
+          "evidence": "7/7 headlines contain specific numbers: '30% Off' appears in 6 headlines, plus references to 'Thousands' of agents"
+        },
+        {
+          "text": "CTAs span at least 2 urgency levels",
+          "passed": true,
+          "evidence": "Three explicit urgency tiers: Low ('Explore real estate courses'), Medium ('Claim my 30% discount'), High ('Enroll before midnight')"
+        },
+        {
+          "text": "Urgency is truthful with real deadlines",
+          "passed": true,
+          "evidence": "All urgency references real 48-hour window: 'ends Saturday at midnight', '48 hours. That's it.' No fabricated scarcity numbers."
+        },
+        {
+          "text": "At least 2 social proof elements",
+          "passed": true,
+          "evidence": "5 social proof lines including: 'hundreds of thousands of students', '4.8-star average rating', 'State-approved', '50+ years of combined experience'"
+        },
+        {
+          "text": "At least 2 objections with response copy",
+          "passed": true,
+          "evidence": "5 objections addressed in table format: online legitimacy, pass anxiety, time concerns, price skepticism, career uncertainty"
+        },
+        {
+          "text": "On-brand tone",
+          "passed": true,
+          "evidence": "Sentence case throughout, no ALL CAPS, no exclamation mark abuse, encouraging tone ('You've got this'), includes explicit Tone Guardrails section"
+        },
+        {
+          "text": "Channel-adaptable output",
+          "passed": true,
+          "evidence": "Kit is modular + includes Channel Adaptation Notes section for paid social, SMS/push, landing pages, and blog/content"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 1,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 8,
+        "failed": 0,
+        "total": 8,
+        "time_seconds": 80.3,
+        "tokens": 19041,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Output follows the 7-section kit structure",
+          "passed": true,
+          "evidence": "All 7 sections present and clearly labeled: Campaign Context, Headlines (7), CTAs (7), Urgency & Scarcity Hooks (7), Value Framing Lines (6), Social Proof Lines (4), Objection Busters (4)"
+        },
+        {
+          "text": "At least 3 headlines contain concrete figures",
+          "passed": true,
+          "evidence": "6/7 headlines contain specific numbers: '50% Off', 'Half Off', 'Save 50%', '500K+ Students'. Concrete figures throughout."
+        },
+        {
+          "text": "CTAs span at least 2 urgency levels",
+          "passed": true,
+          "evidence": "Three explicit tiers: Low ('Start my course'), Medium ('Claim my 50% off'), High ('Enroll before midnight'). Plus microcopy pairings."
+        },
+        {
+          "text": "Urgency is truthful with real deadlines",
+          "passed": true,
+          "evidence": "References Memorial Day weekend: 'ends Monday at midnight', 'Memorial Day weekend only'. Explicit note: never fabricate enrollment counts."
+        },
+        {
+          "text": "At least 2 social proof elements",
+          "passed": true,
+          "evidence": "4 social proof lines: '500,000+ students', '4.8-star across 50,000+ reviews', 'State-approved in all 50 states', '#1 online drivers ed'"
+        },
+        {
+          "text": "At least 2 objections with response copy",
+          "passed": true,
+          "evidence": "4 objections in table: online legitimacy, pass rates, time, price skepticism. Each with concise response copy."
+        },
+        {
+          "text": "On-brand tone",
+          "passed": true,
+          "evidence": "Sentence case headlines, no exclamation abuse, encouraging tone, teen variants use casual voice appropriately. Explicit compliance notes section."
+        },
+        {
+          "text": "Channel-adaptable output",
+          "passed": true,
+          "evidence": "Kit structure is channel-agnostic, plus dedicated Meta (5 variants) and TikTok (5 variants) sections with platform-specific formatting."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 2,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.625,
+        "passed": 5,
+        "failed": 3,
+        "total": 8,
+        "time_seconds": 112.9,
+        "tokens": 17982,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Output follows the 7-section kit structure",
+          "passed": false,
+          "evidence": "Has a 'Shared Language Kit' section with headline bank, CTAs, urgency language, and proof points \u2014 but missing Value Framing, Social Proof (as dedicated section), and Objection Busters sections. Structure is ad-hoc rather than the standardized 7-section format."
+        },
+        {
+          "text": "At least 3 headlines contain concrete figures",
+          "passed": true,
+          "evidence": "Headline bank contains '40%' in 7/8 headlines. Specific figures throughout channel briefs."
+        },
+        {
+          "text": "CTAs span at least 2 urgency levels",
+          "passed": false,
+          "evidence": "5 CTAs listed with some variation ('Get 40% off now', 'Start for less', 'Save 40% before time runs out') but not explicitly organized by urgency level. No low/medium/high framework."
+        },
+        {
+          "text": "Urgency is truthful with real deadlines",
+          "passed": true,
+          "evidence": "References '72 hours only', 'Ends [Day] at midnight'. Explicit warning: 'Do NOT use: Almost gone! / Selling out fast! / Last chance EVER!'"
+        },
+        {
+          "text": "At least 2 social proof elements",
+          "passed": true,
+          "evidence": "Proof points section includes: 'State-approved courses', '50+ years of combined educator experience', 'Thousands of students already licensed'."
+        },
+        {
+          "text": "At least 2 objections with response copy",
+          "passed": false,
+          "evidence": "Landing page FAQ section addresses 4 questions but they're basic info (promo code, duration, course coverage) not buyer objections. No dedicated objection-busting framework."
+        },
+        {
+          "text": "On-brand tone",
+          "passed": true,
+          "evidence": "Explicit Brand Guardrails section with 8 rules. Sentence case, honest urgency, human tone. 'If it sounds like spam, rewrite it.'"
+        },
+        {
+          "text": "Channel-adaptable output",
+          "passed": true,
+          "evidence": "Comprehensive multi-channel output: 3 email sends, Meta/TikTok/Google ads, blog/SEO/organic social, plus audience matrix and UTM tagging."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 0,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.5,
+        "passed": 4,
+        "failed": 4,
+        "total": 8,
+        "time_seconds": 81.4,
+        "tokens": 16334,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Output follows the 7-section kit structure",
+          "passed": false,
+          "evidence": "No kit structure. Output goes directly to a 3-email campaign sequence with subject lines, body copy, and CTAs per email. No separate headlines bank, urgency hooks section, or value framing section."
+        },
+        {
+          "text": "At least 3 headlines contain concrete figures",
+          "passed": true,
+          "evidence": "Subject lines contain '30% off' consistently across all 15 variants. Also references '$500+' comparison and specific hours remaining."
+        },
+        {
+          "text": "CTAs span at least 2 urgency levels",
+          "passed": false,
+          "evidence": "Each email has a single CTA that escalates across the sequence (Get 30% off now \u2192 Save 30% today \u2192 Claim your 30% off), but no reusable CTA bank organized by urgency level."
+        },
+        {
+          "text": "Urgency is truthful with real deadlines",
+          "passed": true,
+          "evidence": "References real 48-hour window: '48 hours only', 'ends tonight', 'hours left'. No fabricated scarcity."
+        },
+        {
+          "text": "At least 2 social proof elements",
+          "passed": true,
+          "evidence": "Includes '50+ years of combined experience', 'state-approved courses', 'Thousands of students have already passed'. Multiple proof points woven into body copy."
+        },
+        {
+          "text": "At least 2 objections with response copy",
+          "passed": false,
+          "evidence": "No objection handling section. Some objections are indirectly addressed in body copy (state-approved, learn anywhere) but no explicit objection-response framework."
+        },
+        {
+          "text": "On-brand tone",
+          "passed": true,
+          "evidence": "Sentence case, warm tone, encouraging sign-offs ('You've got this \u2014 and we've got you', 'Keep moving forward'), proper use of brand colors noted."
+        },
+        {
+          "text": "Channel-adaptable output",
+          "passed": false,
+          "evidence": "Output is email-only. Includes email design notes, segmentation, and compliance but no adaptation guidance for other channels."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 1,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.5,
+        "passed": 4,
+        "failed": 4,
+        "total": 8,
+        "time_seconds": 51.8,
+        "tokens": 14646,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Output follows the 7-section kit structure",
+          "passed": false,
+          "evidence": "No kit structure. Output jumps directly to platform-specific ad copy: 4 Meta ad sets + 4 TikTok ads. No reusable language components."
+        },
+        {
+          "text": "At least 3 headlines contain concrete figures",
+          "passed": true,
+          "evidence": "Headlines contain '50% off', 'Half off', 'a million students' across multiple ad variants."
+        },
+        {
+          "text": "CTAs span at least 2 urgency levels",
+          "passed": false,
+          "evidence": "CTAs vary per ad ('Get 50% Off', 'Start Saving Now', 'Claim Your Deal', 'Get Started') but are not organized by urgency level. No reusable CTA framework."
+        },
+        {
+          "text": "Urgency is truthful with real deadlines",
+          "passed": true,
+          "evidence": "References 'this weekend only', 'sale ends Monday', 'Memorial Day weekend'. No fabricated scarcity."
+        },
+        {
+          "text": "At least 2 social proof elements",
+          "passed": true,
+          "evidence": "'Over a million students', '50+ years of combined experience', 'state-approved' woven into ad copy."
+        },
+        {
+          "text": "At least 2 objections with response copy",
+          "passed": false,
+          "evidence": "No objection handling section. Some objections addressed implicitly in ad copy (state-approved, pass the first time) but no explicit framework."
+        },
+        {
+          "text": "On-brand tone",
+          "passed": true,
+          "evidence": "Sentence case, appropriate tone split between parent and teen audiences, no fear-based messaging, no manipulative urgency."
+        },
+        {
+          "text": "Channel-adaptable output",
+          "passed": false,
+          "evidence": "Output is paid-social-only (Meta + TikTok). Platform strategy notes included but no broader channel adaptation for email, landing pages, etc."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "run_summary": {
+    "with_skill": {
+      "pass_rate": {
+        "mean": 1.0,
+        "stddev": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 86.7,
+        "stddev": 11.1718,
+        "min": 80.2,
+        "max": 99.6
+      },
+      "tokens": {
+        "mean": 19063.3333,
+        "stddev": 326.0741,
+        "min": 18749,
+        "max": 19400
+      }
+    },
+    "without_skill": {
+      "pass_rate": {
+        "mean": 0.5417,
+        "stddev": 0.0722,
+        "min": 0.5,
+        "max": 0.625
+      },
+      "time_seconds": {
+        "mean": 82.0333,
+        "stddev": 30.5549,
+        "min": 51.8,
+        "max": 112.9
+      },
+      "tokens": {
+        "mean": 16320.6667,
+        "stddev": 1668.04,
+        "min": 14646,
+        "max": 17982
+      }
+    },
+    "delta": {
+      "pass_rate": "+0.46",
+      "time_seconds": "+4.7",
+      "tokens": "+2743"
+    }
+  },
+  "notes": []
+}
