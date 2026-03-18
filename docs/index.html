@@ -901,7 +901,7 @@
   <header class="hero">
     <div class="hero-badge">Claude Code Plugin</div>
     <h1>Aceable Marketing Skills</h1>
-    <p class="tagline">9 expert skills for content creation, campaigns, social media, brand voice, and building your own — built for Aceable's marketing team.</p>
+    <p class="tagline">10 expert skills for content creation, campaigns, social media, brand voice, and building your own — built for Aceable's marketing team.</p>
     <div class="install-cmd" onclick="copyInstall(this)">
       <span class="prompt">$</span>
       <span>npx github:aceable-ai/mktg-skills</span>
@@ -1120,6 +1120,18 @@
           </div>
         </div>
 
+        <div class="skill-card campaign">
+          <div class="accent-bar"></div>
+          <div class="card-body">
+            <div class="card-header">
+              <div class="icon">&#127991;&#65039;</div>
+              <span class="skill-name"><span class="slash-prefix">/</span>promo-language-kit</span>
+            </div>
+            <p class="skill-desc">Generate conversion-optimized copy kits for flash sales and promos — headlines, CTAs, urgency hooks, value framing, and objection busters.</p>
+            <span class="skill-tag">Campaign</span>
+          </div>
+        </div>
+
         <div class="skill-card social">
           <div class="accent-bar"></div>
           <div class="card-body">
@@ -1323,7 +1335,7 @@
           <div class="cat-left">
             <span class="cat-icon">&#128640;</span>
             <span class="cat-name" style="color: var(--campaign);">Campaign & Ads</span>
-            <span class="cat-count">2 skills</span>
+            <span class="cat-count">3 skills</span>
           </div>
           <span class="chevron">&#9660;</span>
         </div>
@@ -1345,6 +1357,15 @@
               <ul class="file-list">
                 <li>SKILL.md — Copy frameworks (PAS, BAB, AIDA), output format, quality checks</li>
                 <li>PLATFORM_SPECS.md — Character limits and specs for all ad platforms</li>
+              </ul>
+            </div>
+            <div class="skill-detail">
+              <h4 style="color: var(--campaign);">promo-language-kit</h4>
+              <p>Generate a structured kit of reusable promotional copy components for flash sales, limited-time offers, and discount campaigns. Produces 7 components: campaign context, headlines ranked by directness, CTAs across urgency levels, urgency &amp; scarcity hooks, value framing lines, social proof lines, and objection busters.</p>
+              <p>Channel-agnostic by design — email specialists, paid social teams, and content creators all pull from the same language framework. Includes tone guardrails to keep promo copy on-brand and channel adaptation notes for email, paid social, landing pages, SMS, and blog.</p>
+              <div class="usage-example"><span class="cmd-prefix">/</span>promo-language-kit 48-hour flash sale 40% off teen drivers ed</div>
+              <ul class="file-list">
+                <li>SKILL.md — Kit structure, copy patterns, tone guardrails, channel adaptation</li>
               </ul>
             </div>
           </div>
@@ -1399,7 +1420,7 @@
               <div class="code-block">
                 <span class="prompt">$</span> <span class="cmd">npx</span> <span class="arg">github:aceable-ai/mktg-skills</span>
               </div>
-              <p>Run this in your project root. It installs 8 commands (with brand voice baked into all marketing commands) to <code>.claude/commands/</code>.</p>
+              <p>Run this in your project root. It installs 9 commands (with brand voice baked into all marketing commands) to <code>.claude/commands/</code>.</p>
             </div>
           </div>
           <div class="install-step">
@@ -1446,6 +1467,10 @@
           <div class="usage-card">
             <div class="usage-label">Ad Copy</div>
             <div class="usage-cmd"><span class="slash">/</span>ad-copy Meta carousel for defensive driving</div>
+          </div>
+          <div class="usage-card">
+            <div class="usage-label">Promo Language Kit</div>
+            <div class="usage-cmd"><span class="slash">/</span>promo-language-kit Memorial Day 50% off flash sale</div>
           </div>
           <div class="usage-card">
             <div class="usage-label">Social Post</div>

@@ -14,6 +14,7 @@ const COMMANDS = [
   'seo-optimize',
   'campaign-brief',
   'ad-copy',
+  'promo-language-kit',
   'social-post',
   'content-calendar',
 ];
@@ -26,6 +27,7 @@ const FILE_ORDER = {
   'seo-optimize':     ['SKILL.md', 'AUDIT_CRITERIA.md'],
   'campaign-brief':   ['SKILL.md', 'TEMPLATES.md'],
   'ad-copy':          ['SKILL.md', 'PLATFORM_SPECS.md'],
+  'promo-language-kit': ['SKILL.md'],
   'social-post':      ['SKILL.md', 'PLATFORM_GUIDE.md'],
   'content-calendar': ['SKILL.md', 'PLANNING_GUIDE.md'],
 };
@@ -134,8 +136,8 @@ console.log('    1. Open Claude Code in this project');
 console.log('    2. Type /blog-post 5 tips for new teen drivers');
 console.log('    3. Brand voice is baked into every marketing command automatically');
 console.log('');
-console.log('  All 8 commands:');
-console.log('    /skill-creator      /content-brief      /blog-post');
-console.log('    /seo-optimize       /campaign-brief     /ad-copy');
-console.log('    /social-post        /content-calendar');
+console.log('  All 9 commands:');
+console.log('    /skill-creator        /content-brief      /blog-post');
+console.log('    /seo-optimize         /campaign-brief     /ad-copy');
+console.log('    /promo-language-kit   /social-post        /content-calendar');
 console.log('');
