@@ -28,6 +28,8 @@
       --social-glow: rgba(244, 114, 182, 0.18);
       --brand: #a78bfa;
       --brand-glow: rgba(167, 139, 250, 0.18);
+      --tools: #34d399;
+      --tools-glow: rgba(52, 211, 153, 0.18);
     }
 
     * {
@@ -433,6 +435,11 @@
     .skill-card.campaign .skill-tag { color: var(--campaign); background: var(--campaign-glow); }
     .skill-card.social .skill-tag { color: var(--social); background: var(--social-glow); }
     .skill-card.brand .skill-tag { color: var(--brand); background: var(--brand-glow); }
+    .skill-card.tools .accent-bar { background: var(--tools); }
+    .skill-card.tools:hover { box-shadow: 0 0 20px var(--tools-glow); }
+    .skill-card.tools .icon { background: var(--tools-glow); }
+    .skill-card.tools .skill-name { color: var(--tools); }
+    .skill-card.tools .skill-tag { color: var(--tools); background: var(--tools-glow); }
 
     .skill-card .auto-badge {
       display: inline-block;
@@ -446,6 +453,124 @@
       background: var(--brand-glow);
       border: 1px dashed rgba(167, 139, 250, 0.3);
       margin-top: 12px;
+    }
+
+    /* ===== FEATURED SKILL SECTION ===== */
+    .featured-skill {
+      background: var(--surface);
+      border: 1px solid rgba(52, 211, 153, 0.3);
+      border-radius: 14px;
+      padding: 32px;
+      position: relative;
+      overflow: hidden;
+    }
+    .featured-skill::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--tools), rgba(52, 211, 153, 0.2));
+    }
+    .featured-skill .featured-badge {
+      display: inline-block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.65rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      padding: 3px 10px;
+      border-radius: 4px;
+      color: var(--tools);
+      background: var(--tools-glow);
+      border: 1px solid rgba(52, 211, 153, 0.25);
+      margin-bottom: 16px;
+    }
+    .featured-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 12px;
+    }
+    .featured-icon {
+      font-size: 1.6rem;
+      width: 48px;
+      height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 12px;
+      background: var(--tools-glow);
+      flex-shrink: 0;
+    }
+    .featured-name {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--tools);
+    }
+    .featured-subtitle {
+      font-size: 0.88rem;
+      color: var(--text-dim);
+      margin-top: 2px;
+    }
+    .featured-desc {
+      font-size: 0.92rem;
+      color: var(--text-dim);
+      line-height: 1.7;
+      margin-bottom: 20px;
+      max-width: 720px;
+    }
+    .featured-capabilities {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .capability {
+      display: flex;
+      gap: 10px;
+      background: var(--surface-bright);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+    .capability .cap-icon {
+      font-size: 1.1rem;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .capability strong {
+      font-size: 0.85rem;
+      display: block;
+      margin-bottom: 4px;
+    }
+    .capability p {
+      font-size: 0.8rem;
+      color: var(--text-dim);
+      line-height: 1.5;
+      margin: 0;
+    }
+    .featured-example {
+      background: var(--surface-bright);
+      border-radius: 8px;
+      padding: 12px 16px;
+      max-width: 560px;
+    }
+    .featured-example .example-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+    .featured-example .example-cmd {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.82rem;
+      color: var(--text);
+    }
+    .featured-example .example-cmd .slash {
+      color: var(--tools);
     }
 
     /* ===== WORKFLOW VISUALIZATION ===== */
@@ -776,7 +901,7 @@
   <header class="hero">
     <div class="hero-badge">Claude Code Plugin</div>
     <h1>Aceable Marketing Skills</h1>
-    <p class="tagline">8 expert skills for content creation, campaigns, social media, and brand voice — built for Aceable's marketing team.</p>
+    <p class="tagline">9 expert skills for content creation, campaigns, social media, brand voice, and building your own — built for Aceable's marketing team.</p>
     <div class="install-cmd" onclick="copyInstall(this)">
       <span class="prompt">$</span>
       <span>npx github:aceable-ai/mktg-skills</span>
@@ -863,10 +988,65 @@
       </div>
     </section>
 
+    <!-- SKILL CREATOR - FEATURED -->
+    <section>
+      <div class="section-title">Create Your Own Skills</div>
+      <div class="featured-skill">
+        <span class="featured-badge">Included in this package</span>
+        <div class="featured-header">
+          <div class="featured-icon">&#128736;&#65039;</div>
+          <div>
+            <div class="featured-name"><span style="opacity:0.7">/</span>skill-creator</div>
+            <p class="featured-subtitle">Build custom AI skills for any workflow</p>
+          </div>
+        </div>
+        <p class="featured-desc">Every skill on this page was built with the skill creator. It guides you through designing, testing, and iterating on new Claude Code skills — turning any repeatable workflow into a reusable slash command your team can use.</p>
+        <div class="featured-capabilities">
+          <div class="capability">
+            <span class="cap-icon">&#128221;</span>
+            <div>
+              <strong>Draft Skills</strong>
+              <p>Guided interview process to capture intent, define outputs, and write structured skill files</p>
+            </div>
+          </div>
+          <div class="capability">
+            <span class="cap-icon">&#129514;</span>
+            <div>
+              <strong>Test &amp; Evaluate</strong>
+              <p>Run test cases, grade outputs, and benchmark performance with before/after comparisons</p>
+            </div>
+          </div>
+          <div class="capability">
+            <span class="cap-icon">&#128260;</span>
+            <div>
+              <strong>Iterate &amp; Improve</strong>
+              <p>Visual review interface for feedback, quantitative metrics, and iterative refinement</p>
+            </div>
+          </div>
+        </div>
+        <div class="featured-example">
+          <div class="example-label">Example</div>
+          <div class="example-cmd"><span class="slash">/</span>skill-creator I want a skill that generates weekly email newsletters</div>
+        </div>
+      </div>
+    </section>
+
     <!-- SKILL OVERVIEW GRID -->
     <section>
       <div class="section-title">Skills Overview</div>
       <div class="skill-grid">
+
+        <div class="skill-card tools">
+          <div class="accent-bar"></div>
+          <div class="card-body">
+            <div class="card-header">
+              <div class="icon">&#128736;&#65039;</div>
+              <span class="skill-name"><span class="slash-prefix">/</span>skill-creator</span>
+            </div>
+            <p class="skill-desc">Design, test, and iterate on new Claude Code skills. Turn any repeatable workflow into a reusable slash command.</p>
+            <span class="skill-tag">Tools</span>
+          </div>
+        </div>
 
         <div class="skill-card brand">
           <div class="accent-bar"></div>
@@ -1042,6 +1222,32 @@
     <section>
       <div class="section-title">Skill Details</div>
 
+      <!-- Tools -->
+      <div class="category-section" onclick="this.classList.toggle('open')">
+        <div class="category-header">
+          <div class="cat-left">
+            <span class="cat-icon">&#128736;&#65039;</span>
+            <span class="cat-name" style="color: var(--tools);">Tools</span>
+            <span class="cat-count">1 skill</span>
+          </div>
+          <span class="chevron">&#9660;</span>
+        </div>
+        <div class="category-body">
+          <div class="category-content">
+            <div class="skill-detail">
+              <h4 style="color: var(--tools);">skill-creator</h4>
+              <p>A meta-skill for building new skills. Guides you through the full lifecycle: capturing intent via interview, writing structured SKILL.md files with proper frontmatter, creating test cases, running evaluations with before/after benchmarks, iterating based on feedback, and optimizing skill descriptions for accurate triggering.</p>
+              <p>Supports the complete eval loop: spawns test runs with and without the skill, grades outputs against assertions, aggregates benchmarks, and launches a visual review interface. Includes a description optimizer that trains triggering accuracy against eval queries.</p>
+              <div class="usage-example"><span class="cmd-prefix">/</span>skill-creator I want a skill that writes customer case studies</div>
+              <ul class="file-list">
+                <li>SKILL.md — Full skill creation workflow, writing patterns, iteration loop</li>
+                <li>references/schemas.md — JSON schemas for evals, grading, benchmarks, and timing</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <!-- Brand & Strategy -->
       <div class="category-section" onclick="this.classList.toggle('open')">
         <div class="category-header">
@@ -1193,7 +1399,7 @@
               <div class="code-block">
                 <span class="prompt">$</span> <span class="cmd">npx</span> <span class="arg">github:aceable-ai/mktg-skills</span>
               </div>
-              <p>Run this in your project root. It installs 7 commands (with brand voice baked in) to <code>.claude/commands/</code>.</p>
+              <p>Run this in your project root. It installs 8 commands (with brand voice baked into all marketing commands) to <code>.claude/commands/</code>.</p>
             </div>
           </div>
           <div class="install-step">
@@ -1217,6 +1423,10 @@
 
         <h3 style="margin-top: 32px;">Example Commands</h3>
         <div class="usage-grid">
+          <div class="usage-card">
+            <div class="usage-label">Create a Skill</div>
+            <div class="usage-cmd"><span class="slash">/</span>skill-creator a skill for writing customer case studies</div>
+          </div>
           <div class="usage-card">
             <div class="usage-label">Content Brief</div>
             <div class="usage-cmd"><span class="slash">/</span>content-brief drivers ed for teens in Texas</div>

@@ -8,6 +8,7 @@ const TARGET_DIR = path.join(process.cwd(), '.claude', 'commands');
 
 // Skills that become slash commands (user-invocable)
 const COMMANDS = [
+  'skill-creator',
   'content-brief',
   'blog-post',
   'seo-optimize',
@@ -19,6 +20,7 @@ const COMMANDS = [
 
 // File merge order per skill (SKILL.md first, then reference files)
 const FILE_ORDER = {
+  'skill-creator':    ['SKILL.md', 'references/schemas.md'],
   'content-brief':    ['SKILL.md', 'TEMPLATES.md'],
   'blog-post':        ['SKILL.md', 'SEO_CHECKLIST.md'],
   'seo-optimize':     ['SKILL.md', 'AUDIT_CRITERIA.md'],
@@ -108,8 +110,9 @@ for (const cmd of COMMANDS) {
   // Merge skill files into a single .md
   const skillContent = mergeSkillFiles(srcDir, cmd);
 
-  // Combine: brand-voice context + skill content
-  const fullContent = brandVoice
+  // Combine: brand-voice context + skill content (skip brand-voice for non-marketing skills)
+  const skipBrandVoice = ['skill-creator'];
+  const fullContent = (brandVoice && !skipBrandVoice.includes(cmd))
     ? brandVoice + '\n\n---\n\n' + skillContent
     : skillContent;
 
@@ -129,10 +132,10 @@ console.log('');
 console.log('  Getting started:');
 console.log('    1. Open Claude Code in this project');
 console.log('    2. Type /blog-post 5 tips for new teen drivers');
-console.log('    3. Brand voice is baked into every command automatically');
+console.log('    3. Brand voice is baked into every marketing command automatically');
 console.log('');
-console.log('  All 7 commands:');
-console.log('    /content-brief      /blog-post          /seo-optimize');
-console.log('    /campaign-brief     /ad-copy            /social-post');
-console.log('    /content-calendar');
+console.log('  All 8 commands:');
+console.log('    /skill-creator      /content-brief      /blog-post');
+console.log('    /seo-optimize       /campaign-brief     /ad-copy');
+console.log('    /social-post        /content-calendar');
 console.log('');
